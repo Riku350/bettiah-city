@@ -168,9 +168,11 @@ const AppContext = createContext<AppContextValue | null>(null);
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Language>(() => {
     try {
-      return (localStorage.getItem('bettiah_lang') as Language) || 'hi';
+      const saved = localStorage.getItem('bettiah_lang_v2');
+      if (saved === 'hi' || saved === 'en') return saved;
+      return 'en';
     } catch {
-      return 'hi';
+      return 'en';
     }
   });
 
@@ -195,7 +197,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     document.documentElement.lang = lang;
     try {
-      localStorage.setItem('bettiah_lang', lang);
+      localStorage.setItem('bettiah_lang_v2', lang);
     } catch {}
   }, [lang]);
 
