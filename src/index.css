@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* === BETTIAH CITY Typography === */
+  --font-sans: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+
+  /* === Official Banner Theme Palette === */
+  --color-canvas: #F4F8FD;
+  --color-surface: #FFFFFF;
+  --color-navy: #072D5B;
+  --color-navy-dark: #041D3D;
+  --color-teal2: #1D7EC9;
+  --color-gold: #FFC914;
+  --color-ink: #0B223D;
+  --color-muted: #4F647C;
+  --color-line: #DCE7F3;
+  --color-ok: #15803D;
+  --color-warn: #D97706;
+  --color-err: #D9362F;
+
+  /* Map legacy scales to Royal Navy (#072D5B) & Bright Sky (#1D7EC9) */
+  --color-champaran-950: #041D3D;
+  --color-champaran-900: #06254C;
+  --color-champaran-800: #072D5B;
+  --color-champaran-700: #0B3F7C;
+  --color-champaran-600: #155AA3;
+  --color-champaran-500: #1D7EC9;
+  --color-champaran-100: #E3EFFB;
+  --color-champaran-50: #F0F6FD;
+
+  --color-ashoka-600: #1567A8;
+  --color-ashoka-500: #1D7EC9;
+  --color-ashoka-400: #4BA3E3;
+  --color-ashoka-100: #DFEFFC;
+  --color-ashoka-50: #F0F8FF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F4F8FD;
+    color: #0B223D;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="en"] {
+    font-family: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  }
+  html[lang="en"] body {
+    line-height: 1.65;
+  }
+  html[lang="en"] h1,
+  html[lang="en"] h2,
+  html[lang="en"] h3,
+  html[lang="en"] h4 {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+    line-height: 1.24;
+  }
+
+  html[lang="hi"] {
+    font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+  }
+  html[lang="hi"] body {
+    line-height: 1.75;
+    letter-spacing: 0;
+  }
+  html[lang="hi"] h1,
+  html[lang="hi"] h2,
+  html[lang="hi"] h3,
+  html[lang="hi"] h4 {
+    font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: 0;
+    line-height: 1.38;
+  }
+
+  html.dark,
+  .dark body {
+    background-color: #061529;
+    color: #E8F1FA;
+  }
+
+  body {
+    background-color: #F4F8FD;
+    color: #0B223D;
+    overflow-x: clip;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  .leaflet-container,
+  .leaflet-popup-content {
+    z-index: 10;
+    font-family: inherit;
+  }
+}
+
+/* Banner-Matched UI Surface Helpers */
+.bc-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7F3;
+  border-radius: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.bc-card:hover {
+  border-color: rgba(29, 126, 201, 0.45);
+  box-shadow: 0 12px 28px -18px rgba(7, 45, 91, 0.28);
+}
+.dark .bc-card {
+  background-color: #0D223D;
+  border-color: #1D3B60;
+}
+.dark .bc-card:hover {
+  border-color: rgba(255, 201, 20, 0.48);
+}
+
+.bc-btn-primary {
+  background-color: #072D5B;
+  color: #FFFFFF;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: background-color 0.18s ease, transform 0.15s ease;
+}
+.bc-btn-primary:hover {
+  background-color: #0B3F7C;
+}
+.dark .bc-btn-primary {
+  background-color: #FFC914;
+  color: #072D5B;
+}
+.dark .bc-btn-primary:hover {
+  background-color: #FFD547;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(7, 45, 91, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(7, 45, 91, 0.48);
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.3s ease-out both;
+}
+
+@keyframes bc-skeleton {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.bc-skeleton {
+  background: linear-gradient(90deg, #E8F0FA 25%, #F5F9FE 50%, #E8F0FA 75%);
+  background-size: 200% 100%;
+  animation: bc-skeleton 1.5s ease-in-out infinite;
+}
+.dark .bc-skeleton {
+  background: linear-gradient(90deg, #102847 25%, #17375F 50%, #102847 75%);
+  background-size: 200% 100%;
+}
+
+/* Official Banner-Matched RIKZEN Shimmer */
+@keyframes rikzen-shimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.rikzen-wordmark {
+  background: linear-gradient(90deg, #072D5B, #1D7EC9, #D99B00, #1D7EC9, #072D5B);
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rikzen-shimmer 5.5s ease-in-out infinite;
+}
+
+.dark .rikzen-wordmark {
+  background: linear-gradient(90deg, #FFC914, #6CC0FF, #FFE178, #6CC0FF, #FFC914);
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rikzen-wordmark {
+    animation: none;
+    background: none;
+    color: #072D5B;
+  }
+  .dark .rikzen-wordmark {
+    color: #FFC914;
+  }
+  .bc-skeleton {
+    animation: none;
+  }
+}
+
+@media print {
+  header, nav, .no-print {
+    display: none !important;
+  }
+}

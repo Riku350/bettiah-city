@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // FULLY AUTOMATED PORTAL: Public read-only access for all information collections.
+    // All writes happen strictly server-side via Firebase Cloud Functions (Admin SDK).
+    match /{collection}/{docId} {
+      allow read: if collection in [
+        'news', 'news_sources', 'news_categories',
+        'reporters', 'influencers',
+        'tourist_places', 'restaurants', 'hotels', 'local_businesses',
+        'districts', 'subdivisions', 'blocks', 'panchayats', 'villages',
+        'hamlets', 'settlements', 'households', 'population_records', 'wards',
+        'representatives', 'elections', 'officers', 'departments', 'department_contacts',
+        'police_stations', 'cyber_cells', 'helplines', 'hospitals', 'doctors',
+        'schools', 'colleges', 'institutions', 'banks', 'businesses',
+        'images', 'banner_slides', 'government_schemes', 'data_sources',
+        'public_contacts', 'events', 'weather'
+      ];
+      allow write: if false;
+    }
+
+    // Internal automation, source & verification logs: blocked from public clients
+    match /source_records/{docId} { allow read, write: if false; }
+    match /verification_logs/{docId} { allow read, write: if false; }
+    match /automation_logs/{docId} { allow read, write: if false; }
+    match /admin_logs/{docId} { allow read, write: if false; }
+    match /admins/{docId} { allow read, write: if false; }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

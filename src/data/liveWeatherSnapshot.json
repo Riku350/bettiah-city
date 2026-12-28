@@ -1,0 +1,12 @@
+{
+  "locationEn": "Bettiah, West Champaran",
+  "locationHi": "बेतिया, पश्चिम चंपारण",
+  "temperatureC": 19.3,
+  "humidityPct": 83,
+  "windSpeedKmh": 1.9,
+  "weatherCode": 3,
+  "observedAt": "2026-12-27T17:30",
+  "sourceUrl": "https://open-meteo.com/",
+  "sourceName": "Open-Meteo Weather API",
+  "lastCheckedAt": "2026-12-27T12:13:45.855Z"
+}

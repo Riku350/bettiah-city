@@ -1,0 +1,29 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "villages",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "blockSlug", "order": "ASCENDING" },
+        { "fieldPath": "nameEn", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "panchayats",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "blockSlug", "order": "ASCENDING" },
+        { "fieldPath": "nameEn", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "representatives",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "isCurrent", "order": "DESCENDING" },
+        { "fieldPath": "constituencyNumber", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

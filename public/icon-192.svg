@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <defs>
+    <linearGradient id="bc-app" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#173B63" />
+      <stop offset="1" stop-color="#087E8B" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#bc-app)" />
+  <circle cx="96" cy="84" r="52" stroke="#E5A93D" stroke-width="6.5" stroke-opacity="0.88" />
+  <path d="M96 32l18 28H78l18-28z" fill="#E5A93D" />
+  <rect x="82" y="64" width="28" height="68" rx="6" fill="#FFFFFF" />
+  <rect x="58" y="132" width="76" height="15" rx="6" fill="#FFFFFF" />
+  <rect x="46" y="151" width="100" height="11" rx="5.5" fill="#E5A93D" />
+</svg>

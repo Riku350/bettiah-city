@@ -1,0 +1,18 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Public read-only access for verified portal media.
+    // Uploads are performed strictly server-side via Firebase Cloud Functions.
+    match /media/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /uploads/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
