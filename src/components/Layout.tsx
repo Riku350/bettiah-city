@@ -147,6 +147,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   { to: '/eat-shop', hi: 'भोजन व शॉपिंग', en: 'Eat & Shop' },
                   { to: '/reporters', hi: 'पत्रकार', en: 'Reporters' },
                   { to: '/departments', hi: 'सरकारी विभाग', en: 'Departments' },
+                  { to: '/ration-dealers', hi: 'राशन डीलर (ePDS)', en: 'Ration / ePDS' },
                   { to: '/blocks', hi: '18 प्रखंड', en: '18 Blocks' },
                   { to: '/villages', hi: 'गाँव व टोले', en: 'Villages' },
                   { to: '/representatives', hi: 'सांसद / विधायक', en: 'MP & MLA' },
@@ -236,6 +237,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <li><Link to="/villages" className="transition hover:text-[#1D7EC9]">{t(lang, 'गाँव, पंचायत व टोले', 'Villages & Hamlets')}</Link></li>
                 <li><Link to="/blocks" className="transition hover:text-[#1D7EC9]">{t(lang, 'सभी 18 प्रखंड', 'All 18 Blocks')}</Link></li>
                 <li><Link to="/departments" className="transition hover:text-[#1D7EC9]">{t(lang, 'सरकारी विभाग (35)', 'Govt Departments')}</Link></li>
+                <li><Link to="/ration-dealers" className="transition hover:text-[#1D7EC9]">{t(lang, 'राशन कार्ड व ePDS डीलर', 'Ration Dealers (ePDS)')}</Link></li>
                 <li><Link to="/hospitals/gmch-bettiah" className="transition hover:text-[#1D7EC9]">{t(lang, 'GMCH बेतिया', 'GMCH Bettiah')}</Link></li>
                 <li><Link to="/police/cyber-cell" className="transition hover:text-[#1D7EC9]">{t(lang, 'साइबर क्राइम (1930)', 'Cyber Crime (1930)')}</Link></li>
               </ul>

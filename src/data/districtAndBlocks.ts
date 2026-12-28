@@ -621,6 +621,7 @@ export const blocksData: Block[] = [
     sourceName: 'westchamparan.nic.in & Census/VillageInfo',
     verificationStatus: 'verified',
     lastVerifiedDate: LAST_VERIFIED_DATE,
+    photoUrl: '/images/blocks/ramnagar.jpg',
     updatedAt: NOW,
   },
   {

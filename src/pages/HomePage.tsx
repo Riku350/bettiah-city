@@ -28,6 +28,7 @@ import {
   ShieldAlert,
   HeartHandshake,
   Baby,
+  ShoppingBasket,
 } from 'lucide-react';
 import { useApp } from '../contexts/AppContext';
 import { useSEO } from '../hooks/useSEO';
@@ -529,7 +530,7 @@ export function HomePage() {
             actionTo="/departments"
             actionLabel={t(lang, 'सभी विभाग', 'All Departments')}
           />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {[
               {
                 to: '/administration',
@@ -551,6 +552,13 @@ export function HomePage() {
                 hi: 'पुलिस व साइबर 1930',
                 en: 'Police & Cyber',
                 gradient: 'from-[#DC2626] to-[#E11D48]',
+              },
+              {
+                to: '/ration-dealers',
+                icon: ShoppingBasket,
+                hi: 'राशन डीलर (ePDS)',
+                en: 'Ration / ePDS',
+                gradient: 'from-[#EA580C] to-[#F59E0B]',
               },
               {
                 to: '/departments',

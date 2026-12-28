@@ -10,6 +10,7 @@ import { RepresentativesListPage, RepresentativeDetailPage } from './pages/Repre
 import { HospitalsListPage, HospitalDetailPage } from './pages/HospitalsPages';
 import { AdministrationPage, PoliceDirectoryPage, CyberCellPage } from './pages/AdminOfficersPolicePages';
 import { DepartmentsPage } from './pages/DepartmentsPage';
+import { RationDealersPage } from './pages/RationDealersPage';
 import { LiveNewsPage, ReportersPage, EatShopPage, EventsPage } from './pages/PortalExtensionsPages';
 import { EducationDirectoryEnhancedPage, EducationDetailPage, PersonalitiesPage } from './pages/EducationAndPersonalitiesPages';
 import {
@@ -55,6 +56,7 @@ export function App() {
               <Route path="/hospitals/:slug" element={<HospitalDetailPage />} />
               <Route path="/administration" element={<AdministrationPage />} />
               <Route path="/departments" element={<DepartmentsPage />} />
+              <Route path="/ration-dealers" element={<RationDealersPage />} />
               <Route path="/police" element={<PoliceDirectoryPage />} />
               <Route path="/police/cyber-cell" element={<CyberCellPage />} />
               <Route path="/helplines" element={<HelplinesPage />} />
