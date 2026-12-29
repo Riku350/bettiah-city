@@ -40,6 +40,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const navLinks = [
     { to: '/news', labelHi: 'खबरें', labelEn: 'News' },
     { to: '/tourism', labelHi: 'पर्यटन', labelEn: 'Explore' },
+    { to: '/gallery', labelHi: 'गैलरी', labelEn: 'Gallery' },
     { to: '/education', labelHi: 'शिक्षा', labelEn: 'Education' },
     { to: '/hospitals/gmch-bettiah', labelHi: 'स्वास्थ्य', labelEn: 'Health' },
     { to: '/eat-shop', labelHi: 'भोजन', labelEn: 'Eat & Shop' },
@@ -141,6 +142,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 {[
                   { to: '/news', hi: 'ताज़ा खबरें', en: 'Latest News' },
                   { to: '/tourism', hi: 'पर्यटन स्थल', en: 'Explore Places' },
+                  { to: '/gallery', hi: 'गैलरी', en: 'Gallery' },
                   { to: '/education', hi: 'स्कूल व कॉलेज', en: 'Education' },
                   { to: '/hospitals/gmch-bettiah', hi: 'GMCH व अस्पताल', en: 'Hospitals' },
                   { to: '/personalities', hi: 'प्रमुख हस्तियाँ', en: 'Personalities' },
@@ -223,6 +225,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <ul className="space-y-2 text-xs">
                 <li><Link to="/news" className="transition hover:text-[#1D7EC9]">{t(lang, 'ताज़ा खबरें', 'Latest News')}</Link></li>
                 <li><Link to="/tourism" className="transition hover:text-[#1D7EC9]">{t(lang, 'प्रसिद्ध पर्यटन स्थल', 'Famous Places')}</Link></li>
+                <li><Link to="/gallery" className="transition hover:text-[#1D7EC9]">{t(lang, 'बेतिया गैलरी', 'Gallery')}</Link></li>
                 <li><Link to="/education" className="transition hover:text-[#1D7EC9]">{t(lang, 'स्कूल एवं कॉलेज', 'Schools & Colleges')}</Link></li>
                 <li><Link to="/personalities" className="transition hover:text-[#1D7EC9]">{t(lang, 'प्रमुख व्यक्तित्व', 'Famous Personalities')}</Link></li>
                 <li><Link to="/eat-shop" className="transition hover:text-[#1D7EC9]">{t(lang, 'भोजन, होटल व शॉपिंग', 'Eat, Stay & Shop')}</Link></li>

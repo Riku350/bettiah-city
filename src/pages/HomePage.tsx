@@ -37,6 +37,7 @@ import { getNewsCategoryStyle, getSourceMonogram } from '../lib/newsTheme';
 import { VerifiedPhoto } from '../components/SharedUI';
 import { DistrictMap } from '../components/DistrictMap';
 import { BannerSlider } from '../components/BannerSlider';
+import { VideoGalleryGrid } from '../components/VideoGallerySection';
 import { Reveal } from '../components/MotionPrimitives';
 
 function SectionHeader({
@@ -388,6 +389,18 @@ export function HomePage() {
               ))}
             </div>
           </div>
+        </section>
+      </Reveal>
+
+      {/* 6B. GALLERY (Dual 9:16 24×7 Silent Looping Drone Videos) */}
+      <Reveal>
+        <section className="mx-auto max-w-6xl px-4 pb-4 pt-12 sm:px-6 lg:px-8">
+          <SectionHeader
+            title={t(lang, 'बेतिया गैलरी', 'Gallery')}
+            actionTo="/gallery"
+            actionLabel={t(lang, 'पूरा देखें', 'View All')}
+          />
+          <VideoGalleryGrid />
         </section>
       </Reveal>
 
